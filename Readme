@@ -1,0 +1,21 @@
+# Online Quiz Management System
+
+This project is an Online Quiz Management System developed using ASP.NET Web Forms and C#.
+
+## Features
+- Admin can create quizzes
+- Upload questions manually or from Excel
+- Timer-based quiz interface
+- Automatic score calculation
+- Result storage in database
+
+## Technologies Used
+- ASP.NET Web Forms
+- C#
+- HTML
+- CSS
+- JavaScript
+- SQL Server
+
+## Author
+Avilipsa Panda
